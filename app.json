@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "Finanças a Dois",
+    "slug": "financas-a-dois",
+    "scheme": "app4f4577f03d6041f19ebeac3f9466851a",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": false,
+    "plugins": [
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "kotlinVersion": "1.9.25"
+          }
+        }
+      ],
+      [
+        "expo-font",
+        {
+          "fonts": [
+            "./node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Feather.ttf"
+          ]
+        }
+      ]
+    ],
+    "android": {
+      "package": "com.umdollar.financasadois",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "com.umdollar.financasadois"
+    },
+    "icon": "./assets/icon.png"
+  }
+}
